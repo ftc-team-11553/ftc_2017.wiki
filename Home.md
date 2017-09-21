@@ -1,4 +1,4 @@
-# Welcome to the Indiana Drones wiki!
+# Welcome to the Indiana Drones Wiki!
 
 Table of Contents
 * [[Glossary]]
